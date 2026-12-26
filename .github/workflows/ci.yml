@@ -1,6 +1,6 @@
 name: churn-dvc-cml  
 
-on: [push] 
+on: [push, pull_request] 
   
 permissions:   
   contents: write         # le bot commite les fichiers .dvc mis à jour   
