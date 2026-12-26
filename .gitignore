@@ -4,3 +4,5 @@ metrics.txt
 conf_matrix.png
 
 /.dvc/config.local
+/data
+/models
